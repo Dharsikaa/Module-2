@@ -13,7 +13,7 @@ To write a Python program to convert the number **16** into its **binary represe
 ```
 a = 16
 print("Binary representation of", a, "is:", bin(a))
-``
+```
 
 ## Output
 
